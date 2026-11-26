@@ -13,4 +13,3 @@ Avec GitHub Pages : Settings → Pages → Branch `main`, dossier `/site` (ou co
 
 ## Contenu
 - `site/` : l'application
-- `impression/liste_courses_A4x4.pdf` : feuille simple 4 listes par A4, 10 colonnes de cases
