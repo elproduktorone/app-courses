@@ -1,0 +1,7 @@
+Thumbs.db
+.DS_Store
+*.bak
+.ssh/
+*.pem
+*.key
+.env
